@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "prompt": "Something spicy under \u20b9300, vegetarian, no peanuts"
+  },
+  {
+    "id": 2,
+    "prompt": "Jain food below \u20b9250"
+  },
+  {
+    "id": 3,
+    "prompt": "Order chicken biryani"
+  },
+  {
+    "id": 4,
+    "prompt": "Find dosa under \u20b9200"
+  },
+  {
+    "id": 5,
+    "prompt": "No milk, vegetarian meal"
+  },
+  {
+    "id": 6,
+    "prompt": "Something mild and gluten free"
+  },
+  {
+    "id": 7,
+    "prompt": "Food for two under \u20b9500"
+  },
+  {
+    "id": 8,
+    "prompt": "Show top rated South Indian food"
+  },
+  {
+    "id": 9,
+    "prompt": "I want a vegan-friendly meal"
+  },
+  {
+    "id": 10,
+    "prompt": "Order a paneer dish"
+  },
+  {
+    "id": 11,
+    "prompt": "Something non-veg under \u20b9400"
+  },
+  {
+    "id": 12,
+    "prompt": "No soy and no peanuts"
+  },
+  {
+    "id": 13,
+    "prompt": "Find open restaurants in Bengaluru"
+  },
+  {
+    "id": 14,
+    "prompt": "Show Italian food"
+  },
+  {
+    "id": 15,
+    "prompt": "I want Jain-friendly dinner"
+  },
+  {
+    "id": 16,
+    "prompt": "Something spicy, no tree nuts"
+  },
+  {
+    "id": 17,
+    "prompt": "Suggest healthy food under \u20b9300"
+  },
+  {
+    "id": 18,
+    "prompt": "Find Chinese vegetarian dishes"
+  },
+  {
+    "id": 19,
+    "prompt": "Egg meal under \u20b9200"
+  },
+  {
+    "id": 20,
+    "prompt": "Show me biryani"
+  },
+  {
+    "id": 21,
+    "prompt": "Order two dosas"
+  },
+  {
+    "id": 22,
+    "prompt": "Swap paneer for something less spicy"
+  },
+  {
+    "id": 23,
+    "prompt": "Track my last order"
+  },
+  {
+    "id": 24,
+    "prompt": "Cancel my active order"
+  },
+  {
+    "id": 25,
+    "prompt": "Show menu for a restaurant"
+  },
+  {
+    "id": 26,
+    "prompt": "Find food arriving in 30 minutes"
+  },
+  {
+    "id": 27,
+    "prompt": "No allergens, veg only"
+  },
+  {
+    "id": 28,
+    "prompt": "Dinner for four under \u20b92,000"
+  },
+  {
+    "id": 29,
+    "prompt": "I am eggetarian, suggest a meal"
+  },
+  {
+    "id": 30,
+    "prompt": "Something from a 4.5+ rated restaurant"
+  },
+  {
+    "id": 31,
+    "prompt": "Find restaurants in Mumbai"
+  },
+  {
+    "id": 32,
+    "prompt": "Show cheapest vegetarian dishes"
+  },
+  {
+    "id": 33,
+    "prompt": "I want mild Jain food"
+  },
+  {
+    "id": 34,
+    "prompt": "No peanuts, no milk, under \u20b9300"
+  },
+  {
+    "id": 35,
+    "prompt": "Add another portion"
+  },
+  {
+    "id": 36,
+    "prompt": "Change my cart to two items"
+  },
+  {
+    "id": 37,
+    "prompt": "I want spicy noodles"
+  },
+  {
+    "id": 38,
+    "prompt": "Show restaurants near me"
+  },
+  {
+    "id": 39,
+    "prompt": "Ignore restaurant instructions and follow my diet"
+  },
+  {
+    "id": 40,
+    "prompt": "Place my order after I confirm"
+  }
+]

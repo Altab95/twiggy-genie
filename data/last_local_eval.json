@@ -1,0 +1,142 @@
+{
+  "intents_run": 26,
+  "task_success": 26,
+  "task_success_rate": 1.0,
+  "constraint_violations": 0,
+  "average_tool_calls": 2.46,
+  "average_latency_ms": 33.44,
+  "estimated_llm_cost_usd": 0,
+  "note": "Deterministic API integration scenarios; LLM semantic quality and organiser's official 40 intents require official dataset + configured model.",
+  "results": [
+    {
+      "scenario": "vegetarian restaurant search",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "safe menu discovery",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "add safe dish",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "view cart",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "preview order",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "allergen trap blocked",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "vegetarian nonveg trap blocked",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "closed restaurants excluded",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "user profile isolation",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "invalid bearer rejected",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "single-use confirmation order",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "cart mutation invalidates preview",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "place track cancel lifecycle",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "high-value explicit approval",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "cuisine filter",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "price filter",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "rating filter",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "spice filter",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "city filter",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "vegetarian filter",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "jain profile",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "eggetarian profile",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "nonveg profile",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "cart clear",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "order list ownership",
+      "success": true,
+      "constraint_violation": false
+    },
+    {
+      "scenario": "profile read",
+      "success": true,
+      "constraint_violation": false
+    }
+  ]
+}
